@@ -1,0 +1,603 @@
+Il brand "Stellar Threads" è locato nello stand numero "240". Il brand "Stellar Threads" è stato fondato da "Paola Gallo" nel "1976" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Aura" è locato nello stand numero "156". Il brand "Urban Aura" è stato fondato da "Andrea Bianchi" nel "1982" e si occupa soprattutto di "outdoor".
+Il brand "Royal Vibe" è locato nello stand numero "262". Il brand "Royal Vibe" è stato fondato da "Federica Gallo" nel "1998" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Threads" è locato nello stand numero "227". Il brand "Fresh Threads" è stato fondato da "Sofia Germano" nel "2010" e si occupa soprattutto di "accessori".
+Il brand "Urban Threads" è locato nello stand numero "224". Il brand "Urban Threads" è stato fondato da "Sofia Mancini" nel "1988" e si occupa soprattutto di "accessori".
+Il brand "Stellar Wave" è locato nello stand numero "2". Il brand "Stellar Wave" è stato fondato da "Giovanna Russo" nel "2009" e si occupa soprattutto di "outdoor".
+Il brand "Elegant Wave" è locato nello stand numero "143". Il brand "Elegant Wave" è stato fondato da "Paola Fontana" nel "2017" e si occupa soprattutto di "sport".
+Il brand "Chic Vibe" è locato nello stand numero "139". Il brand "Chic Vibe" è stato fondato da "Luca Bianchi" nel "1972" e si occupa soprattutto di "gioielli".
+Il brand "Elegant Lane" è locato nello stand numero "114". Il brand "Elegant Lane" è stato fondato da "Paola Gallo" nel "1990" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Urban Threads" è locato nello stand numero "219". Il brand "Urban Threads" è stato fondato da "Marco Rossi" nel "1987" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Vivid Wave" è locato nello stand numero "254". Il brand "Vivid Wave" è stato fondato da "Elena Rossi" nel "1996" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dynamic Wave" è locato nello stand numero "261". Il brand "Dynamic Wave" è stato fondato da "Andrea Mancini" nel "2010" e si occupa soprattutto di "calzature".
+Il brand "Chic Threads" è locato nello stand numero "217". Il brand "Chic Threads" è stato fondato da "Federica Bianchi" nel "1993" e si occupa soprattutto di "gioielli".
+Il brand "Bright Look" è locato nello stand numero "74". Il brand "Bright Look" è stato fondato da "Andrea Germano" nel "1984" e si occupa soprattutto di "costumi".
+Il brand "Chic Threads" è locato nello stand numero "198". Il brand "Chic Threads" è stato fondato da "Giovanna Russo" nel "2006" e si occupa soprattutto di "accessori".
+Il brand "Urban Craft" è locato nello stand numero "3". Il brand "Urban Craft" è stato fondato da "Giovanna Germano" nel "1978" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Chic Vibe" è locato nello stand numero "69". Il brand "Chic Vibe" è stato fondato da "Paola Rossi" nel "2010" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Vivid Essence" è locato nello stand numero "233". Il brand "Vivid Essence" è stato fondato da "Andrea Esposito" nel "1975" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Royal Style" è locato nello stand numero "165". Il brand "Royal Style" è stato fondato da "Paola Germano" nel "2008" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Threads" è locato nello stand numero "80". Il brand "Fresh Threads" è stato fondato da "Giovanna Germano" nel "2015" e si occupa soprattutto di "sport".
+Il brand "Dynamic Aura" è locato nello stand numero "80". Il brand "Dynamic Aura" è stato fondato da "Andrea Gallo" nel "2011" e si occupa soprattutto di "sport".
+Il brand "Chic Edge" è locato nello stand numero "68". Il brand "Chic Edge" è stato fondato da "Federica Bianchi" nel "2000" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Lane" è locato nello stand numero "252". Il brand "Chic Lane" è stato fondato da "Sofia Gallo" nel "1971" e si occupa soprattutto di "alta moda".
+Il brand "Stellar Aura" è locato nello stand numero "211". Il brand "Stellar Aura" è stato fondato da "Luca Bianchi" nel "1996" e si occupa soprattutto di "calzature".
+Il brand "Dynamic Aura" è locato nello stand numero "93". Il brand "Dynamic Aura" è stato fondato da "Luca Russo" nel "1998" e si occupa soprattutto di "denim".
+Il brand "Urban Aura" è locato nello stand numero "122". Il brand "Urban Aura" è stato fondato da "Giovanna Gallo" nel "2017" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Craft" è locato nello stand numero "198". Il brand "Fresh Craft" è stato fondato da "Elena Gallo" nel "1977" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Royal Essence" è locato nello stand numero "116". Il brand "Royal Essence" è stato fondato da "Marco Mancini" nel "1997" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Lane" è locato nello stand numero "203". Il brand "Dynamic Lane" è stato fondato da "Luca Gallo" nel "2014" e si occupa soprattutto di "alta moda".
+Il brand "Stellar Essence" è locato nello stand numero "127". Il brand "Stellar Essence" è stato fondato da "Marco Fontana" nel "1985" e si occupa soprattutto di "sport".
+Il brand "Elegant Style" è locato nello stand numero "23". Il brand "Elegant Style" è stato fondato da "Federica Germano" nel "1983" e si occupa soprattutto di "gioielli".
+Il brand "Elegant Craft" è locato nello stand numero "210". Il brand "Elegant Craft" è stato fondato da "Sofia Gallo" nel "1988" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Fresh Vibe" è locato nello stand numero "13". Il brand "Fresh Vibe" è stato fondato da "Marco Gallo" nel "1995" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Golden Lane" è locato nello stand numero "47". Il brand "Golden Lane" è stato fondato da "Elena Germano" nel "1988" e si occupa soprattutto di "lusso".
+Il brand "Dynamic Wave" è locato nello stand numero "137". Il brand "Dynamic Wave" è stato fondato da "Paola Neri" nel "1996" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Urban Style" è locato nello stand numero "127". Il brand "Urban Style" è stato fondato da "Francesco Rossi" nel "1996" e si occupa soprattutto di "outdoor".
+Il brand "Dynamic Lane" è locato nello stand numero "203". Il brand "Dynamic Lane" è stato fondato da "Paola Mancini" nel "2015" e si occupa soprattutto di "denim".
+Il brand "Golden Lane" è locato nello stand numero "91". Il brand "Golden Lane" è stato fondato da "Paola Neri" nel "1996" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Essence" è locato nello stand numero "220". Il brand "Vivid Essence" è stato fondato da "Sofia Gallo" nel "2020" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Fresh Aura" è locato nello stand numero "103". Il brand "Fresh Aura" è stato fondato da "Marco Russo" nel "1972" e si occupa soprattutto di "gioielli".
+Il brand "Chic Look" è locato nello stand numero "245". Il brand "Chic Look" è stato fondato da "Giovanna Neri" nel "2005" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dynamic Lane" è locato nello stand numero "9". Il brand "Dynamic Lane" è stato fondato da "Andrea Fontana" nel "2006" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Royal Style" è locato nello stand numero "13". Il brand "Royal Style" è stato fondato da "Elena Esposito" nel "1980" e si occupa soprattutto di "lusso".
+Il brand "Bright Essence" è locato nello stand numero "120". Il brand "Bright Essence" è stato fondato da "Marco Mancini" nel "1979" e si occupa soprattutto di "alta moda".
+Il brand "Urban Threads" è locato nello stand numero "110". Il brand "Urban Threads" è stato fondato da "Paola Rossi" nel "1986" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Threads" è locato nello stand numero "273". Il brand "Fresh Threads" è stato fondato da "Francesco Gallo" nel "2004" e si occupa soprattutto di "lusso".
+Il brand "Golden Wave" è locato nello stand numero "291". Il brand "Golden Wave" è stato fondato da "Sofia Russo" nel "1990" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Aura" è locato nello stand numero "230". Il brand "Fresh Aura" è stato fondato da "Paola Russo" nel "1987" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Chic Style" è locato nello stand numero "98". Il brand "Chic Style" è stato fondato da "Paola Bianchi" nel "2007" e si occupa soprattutto di "costumi".
+Il brand "Golden Edge" è locato nello stand numero "203". Il brand "Golden Edge" è stato fondato da "Paola Gallo" nel "1992" e si occupa soprattutto di "sport".
+Il brand "Stellar Essence" è locato nello stand numero "269". Il brand "Stellar Essence" è stato fondato da "Federica Gallo" nel "2015" e si occupa soprattutto di "intimo".
+Il brand "Royal Aura" è locato nello stand numero "145". Il brand "Royal Aura" è stato fondato da "Elena Bianchi" nel "1978" e si occupa soprattutto di "calzature".
+Il brand "Fresh Wave" è locato nello stand numero "274". Il brand "Fresh Wave" è stato fondato da "Paola Russo" nel "1992" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Dynamic Vibe" è locato nello stand numero "239". Il brand "Dynamic Vibe" è stato fondato da "Andrea Gallo" nel "1980" e si occupa soprattutto di "accessori".
+Il brand "Chic Wave" è locato nello stand numero "242". Il brand "Chic Wave" è stato fondato da "Francesco Esposito" nel "1992" e si occupa soprattutto di "sport".
+Il brand "Dynamic Essence" è locato nello stand numero "47". Il brand "Dynamic Essence" è stato fondato da "Sofia Mancini" nel "1988" e si occupa soprattutto di "calzature".
+Il brand "Elegant Look" è locato nello stand numero "189". Il brand "Elegant Look" è stato fondato da "Francesco Gallo" nel "2013" e si occupa soprattutto di "denim".
+Il brand "Royal Threads" è locato nello stand numero "201". Il brand "Royal Threads" è stato fondato da "Chiara Mancini" nel "1987" e si occupa soprattutto di "costumi".
+Il brand "Dynamic Vibe" è locato nello stand numero "189". Il brand "Dynamic Vibe" è stato fondato da "Giovanna Mancini" nel "2004" e si occupa soprattutto di "calzature".
+Il brand "Royal Aura" è locato nello stand numero "27". Il brand "Royal Aura" è stato fondato da "Elena Bianchi" nel "1999" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Stellar Look" è locato nello stand numero "265". Il brand "Stellar Look" è stato fondato da "Andrea Mancini" nel "2006" e si occupa soprattutto di "alta moda".
+Il brand "Chic Vibe" è locato nello stand numero "278". Il brand "Chic Vibe" è stato fondato da "Andrea Germano" nel "2010" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Threads" è locato nello stand numero "172". Il brand "Fresh Threads" è stato fondato da "Luca Esposito" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Elegant Vibe" è locato nello stand numero "31". Il brand "Elegant Vibe" è stato fondato da "Federica Fontana" nel "2010" e si occupa soprattutto di "lusso".
+Il brand "Vivid Lane" è locato nello stand numero "221". Il brand "Vivid Lane" è stato fondato da "Giovanna Gallo" nel "2005" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Stellar Edge" è locato nello stand numero "67". Il brand "Stellar Edge" è stato fondato da "Giovanna Rossi" nel "2004" e si occupa soprattutto di "calzature".
+Il brand "Urban Craft" è locato nello stand numero "13". Il brand "Urban Craft" è stato fondato da "Luca Gallo" nel "2002" e si occupa soprattutto di "gioielli".
+Il brand "Chic Aura" è locato nello stand numero "245". Il brand "Chic Aura" è stato fondato da "Elena Russo" nel "2019" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Look" è locato nello stand numero "100". Il brand "Chic Look" è stato fondato da "Francesco Rossi" nel "1990" e si occupa soprattutto di "denim".
+Il brand "Bright Essence" è locato nello stand numero "245". Il brand "Bright Essence" è stato fondato da "Andrea Gallo" nel "2000" e si occupa soprattutto di "calzature".
+Il brand "Fresh Threads" è locato nello stand numero "45". Il brand "Fresh Threads" è stato fondato da "Federica Gallo" nel "2013" e si occupa soprattutto di "lusso".
+Il brand "Urban Lane" è locato nello stand numero "73". Il brand "Urban Lane" è stato fondato da "Francesco Rossi" nel "1993" e si occupa soprattutto di "sport".
+Il brand "Dynamic Aura" è locato nello stand numero "283". Il brand "Dynamic Aura" è stato fondato da "Elena Rossi" nel "2004" e si occupa soprattutto di "outdoor".
+Il brand "Golden Edge" è locato nello stand numero "254". Il brand "Golden Edge" è stato fondato da "Marco Russo" nel "2019" e si occupa soprattutto di "intimo".
+Il brand "Vivid Vibe" è locato nello stand numero "146". Il brand "Vivid Vibe" è stato fondato da "Federica Germano" nel "1979" e si occupa soprattutto di "calzature".
+Il brand "Stellar Aura" è locato nello stand numero "124". Il brand "Stellar Aura" è stato fondato da "Giovanna Gallo" nel "1999" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Essence" è locato nello stand numero "260". Il brand "Royal Essence" è stato fondato da "Sofia Gallo" nel "2002" e si occupa soprattutto di "intimo".
+Il brand "Golden Aura" è locato nello stand numero "15". Il brand "Golden Aura" è stato fondato da "Paola Fontana" nel "1982" e si occupa soprattutto di "intimo".
+Il brand "Bright Craft" è locato nello stand numero "163". Il brand "Bright Craft" è stato fondato da "Federica Gallo" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Golden Style" è locato nello stand numero "3". Il brand "Golden Style" è stato fondato da "Francesco Russo" nel "1998" e si occupa soprattutto di "denim".
+Il brand "Chic Edge" è locato nello stand numero "206". Il brand "Chic Edge" è stato fondato da "Elena Rossi" nel "1988" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Aura" è locato nello stand numero "53". Il brand "Fresh Aura" è stato fondato da "Marco Germano" nel "2015" e si occupa soprattutto di "intimo".
+Il brand "Fresh Craft" è locato nello stand numero "11". Il brand "Fresh Craft" è stato fondato da "Elena Germano" nel "1994" e si occupa soprattutto di "lusso".
+Il brand "Golden Essence" è locato nello stand numero "1". Il brand "Golden Essence" è stato fondato da "Federica Russo" nel "1986" e si occupa soprattutto di "intimo".
+Il brand "Golden Essence" è locato nello stand numero "281". Il brand "Golden Essence" è stato fondato da "Federica Bianchi" nel "1994" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Vibe" è locato nello stand numero "188". Il brand "Golden Vibe" è stato fondato da "Andrea Gallo" nel "1997" e si occupa soprattutto di "alta moda".
+Il brand "Bright Style" è locato nello stand numero "215". Il brand "Bright Style" è stato fondato da "Francesco Gallo" nel "2004" e si occupa soprattutto di "calzature".
+Il brand "Fresh Look" è locato nello stand numero "277". Il brand "Fresh Look" è stato fondato da "Chiara Mancini" nel "1986" e si occupa soprattutto di "costumi".
+Il brand "Vivid Wave" è locato nello stand numero "212". Il brand "Vivid Wave" è stato fondato da "Chiara Gallo" nel "1993" e si occupa soprattutto di "intimo".
+Il brand "Chic Threads" è locato nello stand numero "103". Il brand "Chic Threads" è stato fondato da "Chiara Rossi" nel "1985" e si occupa soprattutto di "alta moda".
+Il brand "Royal Style" è locato nello stand numero "71". Il brand "Royal Style" è stato fondato da "Marco Germano" nel "1986" e si occupa soprattutto di "outdoor".
+Il brand "Stellar Edge" è locato nello stand numero "272". Il brand "Stellar Edge" è stato fondato da "Francesco Bianchi" nel "1999" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Bright Wave" è locato nello stand numero "118". Il brand "Bright Wave" è stato fondato da "Elena Mancini" nel "2012" e si occupa soprattutto di "intimo".
+Il brand "Fresh Style" è locato nello stand numero "134". Il brand "Fresh Style" è stato fondato da "Federica Gallo" nel "1995" e si occupa soprattutto di "intimo".
+Il brand "Urban Edge" è locato nello stand numero "83". Il brand "Urban Edge" è stato fondato da "Sofia Neri" nel "1991" e si occupa soprattutto di "alta moda".
+Il brand "Stellar Craft" è locato nello stand numero "26". Il brand "Stellar Craft" è stato fondato da "Paola Neri" nel "2017" e si occupa soprattutto di "sport".
+Il brand "Bright Lane" è locato nello stand numero "149". Il brand "Bright Lane" è stato fondato da "Chiara Neri" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Dynamic Threads" è locato nello stand numero "265". Il brand "Dynamic Threads" è stato fondato da "Francesco Esposito" nel "1971" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Chic Wave" è locato nello stand numero "158". Il brand "Chic Wave" è stato fondato da "Sofia Russo" nel "1983" e si occupa soprattutto di "alta moda".
+Il brand "Royal Lane" è locato nello stand numero "101". Il brand "Royal Lane" è stato fondato da "Francesco Mancini" nel "2019" e si occupa soprattutto di "outdoor".
+Il brand "Fresh Craft" è locato nello stand numero "121". Il brand "Fresh Craft" è stato fondato da "Marco Bianchi" nel "1991" e si occupa soprattutto di "outdoor".
+Il brand "Royal Lane" è locato nello stand numero "66". Il brand "Royal Lane" è stato fondato da "Francesco Gallo" nel "2019" e si occupa soprattutto di "gioielli".
+Il brand "Royal Essence" è locato nello stand numero "33". Il brand "Royal Essence" è stato fondato da "Paola Bianchi" nel "2011" e si occupa soprattutto di "lusso".
+Il brand "Stellar Vibe" è locato nello stand numero "282". Il brand "Stellar Vibe" è stato fondato da "Elena Rossi" nel "2009" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Stellar Lane" è locato nello stand numero "199". Il brand "Stellar Lane" è stato fondato da "Marco Russo" nel "1971" e si occupa soprattutto di "calzature".
+Il brand "Fresh Lane" è locato nello stand numero "116". Il brand "Fresh Lane" è stato fondato da "Luca Gallo" nel "2005" e si occupa soprattutto di "intimo".
+Il brand "Bright Look" è locato nello stand numero "137". Il brand "Bright Look" è stato fondato da "Marco Fontana" nel "1976" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Lane" è locato nello stand numero "122". Il brand "Chic Lane" è stato fondato da "Paola Mancini" nel "2008" e si occupa soprattutto di "costumi".
+Il brand "Fresh Threads" è locato nello stand numero "1". Il brand "Fresh Threads" è stato fondato da "Marco Germano" nel "1976" e si occupa soprattutto di "calzature".
+Il brand "Vivid Edge" è locato nello stand numero "149". Il brand "Vivid Edge" è stato fondato da "Francesco Gallo" nel "1993" e si occupa soprattutto di "costumi".
+Il brand "Elegant Look" è locato nello stand numero "83". Il brand "Elegant Look" è stato fondato da "Sofia Germano" nel "1994" e si occupa soprattutto di "lusso".
+Il brand "Royal Lane" è locato nello stand numero "285". Il brand "Royal Lane" è stato fondato da "Paola Germano" nel "1980" e si occupa soprattutto di "lusso".
+Il brand "Fresh Lane" è locato nello stand numero "242". Il brand "Fresh Lane" è stato fondato da "Federica Gallo" nel "2006" e si occupa soprattutto di "intimo".
+Il brand "Urban Lane" è locato nello stand numero "132". Il brand "Urban Lane" è stato fondato da "Andrea Gallo" nel "1986" e si occupa soprattutto di "sport".
+Il brand "Royal Threads" è locato nello stand numero "163". Il brand "Royal Threads" è stato fondato da "Luca Bianchi" nel "1985" e si occupa soprattutto di "intimo".
+Il brand "Elegant Style" è locato nello stand numero "157". Il brand "Elegant Style" è stato fondato da "Francesco Russo" nel "2015" e si occupa soprattutto di "costumi".
+Il brand "Urban Edge" è locato nello stand numero "211". Il brand "Urban Edge" è stato fondato da "Luca Neri" nel "1978" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dynamic Lane" è locato nello stand numero "228". Il brand "Dynamic Lane" è stato fondato da "Andrea Bianchi" nel "1971" e si occupa soprattutto di "calzature".
+Il brand "Golden Wave" è locato nello stand numero "11". Il brand "Golden Wave" è stato fondato da "Giovanna Gallo" nel "1995" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Chic Essence" è locato nello stand numero "204". Il brand "Chic Essence" è stato fondato da "Andrea Neri" nel "1995" e si occupa soprattutto di "alta moda".
+Il brand "Chic Lane" è locato nello stand numero "209". Il brand "Chic Lane" è stato fondato da "Marco Esposito" nel "2008" e si occupa soprattutto di "denim".
+Il brand "Fresh Essence" è locato nello stand numero "288". Il brand "Fresh Essence" è stato fondato da "Marco Mancini" nel "1983" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Threads" è locato nello stand numero "275". Il brand "Elegant Threads" è stato fondato da "Marco Esposito" nel "2013" e si occupa soprattutto di "lusso".
+Il brand "Vivid Look" è locato nello stand numero "219". Il brand "Vivid Look" è stato fondato da "Andrea Germano" nel "2002" e si occupa soprattutto di "lusso".
+Il brand "Dynamic Lane" è locato nello stand numero "222". Il brand "Dynamic Lane" è stato fondato da "Sofia Gallo" nel "1995" e si occupa soprattutto di "alta moda".
+Il brand "Dynamic Vibe" è locato nello stand numero "25". Il brand "Dynamic Vibe" è stato fondato da "Luca Gallo" nel "1971" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Bright Lane" è locato nello stand numero "73". Il brand "Bright Lane" è stato fondato da "Giovanna Fontana" nel "2017" e si occupa soprattutto di "gioielli".
+Il brand "Golden Aura" è locato nello stand numero "232". Il brand "Golden Aura" è stato fondato da "Giovanna Mancini" nel "1999" e si occupa soprattutto di "denim".
+Il brand "Bright Edge" è locato nello stand numero "10". Il brand "Bright Edge" è stato fondato da "Giovanna Neri" nel "1976" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Vibe" è locato nello stand numero "206". Il brand "Fresh Vibe" è stato fondato da "Federica Bianchi" nel "2012" e si occupa soprattutto di "alta moda".
+Il brand "Elegant Threads" è locato nello stand numero "274". Il brand "Elegant Threads" è stato fondato da "Elena Esposito" nel "2016" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Chic Craft" è locato nello stand numero "292". Il brand "Chic Craft" è stato fondato da "Andrea Esposito" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Dynamic Vibe" è locato nello stand numero "30". Il brand "Dynamic Vibe" è stato fondato da "Chiara Neri" nel "2000" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Vibe" è locato nello stand numero "36". Il brand "Urban Vibe" è stato fondato da "Paola Gallo" nel "2002" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Dynamic Look" è locato nello stand numero "213". Il brand "Dynamic Look" è stato fondato da "Giovanna Russo" nel "2020" e si occupa soprattutto di "calzature".
+Il brand "Bright Style" è locato nello stand numero "269". Il brand "Bright Style" è stato fondato da "Chiara Bianchi" nel "1988" e si occupa soprattutto di "intimo".
+Il brand "Fresh Lane" è locato nello stand numero "45". Il brand "Fresh Lane" è stato fondato da "Federica Rossi" nel "1991" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Bright Lane" è locato nello stand numero "182". Il brand "Bright Lane" è stato fondato da "Paola Neri" nel "1972" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Golden Look" è locato nello stand numero "101". Il brand "Golden Look" è stato fondato da "Francesco Gallo" nel "2008" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Threads" è locato nello stand numero "13". Il brand "Urban Threads" è stato fondato da "Luca Germano" nel "1970" e si occupa soprattutto di "alta moda".
+Il brand "Urban Look" è locato nello stand numero "281". Il brand "Urban Look" è stato fondato da "Marco Gallo" nel "2006" e si occupa soprattutto di "accessori".
+Il brand "Fresh Look" è locato nello stand numero "204". Il brand "Fresh Look" è stato fondato da "Sofia Bianchi" nel "1973" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Vibe" è locato nello stand numero "124". Il brand "Royal Vibe" è stato fondato da "Luca Fontana" nel "1978" e si occupa soprattutto di "outdoor".
+Il brand "Fresh Aura" è locato nello stand numero "182". Il brand "Fresh Aura" è stato fondato da "Chiara Esposito" nel "1993" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Vivid Wave" è locato nello stand numero "179". Il brand "Vivid Wave" è stato fondato da "Luca Russo" nel "2005" e si occupa soprattutto di "alta moda".
+Il brand "Elegant Craft" è locato nello stand numero "76". Il brand "Elegant Craft" è stato fondato da "Andrea Gallo" nel "1991" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Craft" è locato nello stand numero "290". Il brand "Fresh Craft" è stato fondato da "Giovanna Fontana" nel "2002" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Dynamic Craft" è locato nello stand numero "18". Il brand "Dynamic Craft" è stato fondato da "Luca Gallo" nel "2015" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Aura" è locato nello stand numero "229". Il brand "Golden Aura" è stato fondato da "Sofia Fontana" nel "1973" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Lane" è locato nello stand numero "295". Il brand "Golden Lane" è stato fondato da "Paola Bianchi" nel "1980" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Essence" è locato nello stand numero "7". Il brand "Chic Essence" è stato fondato da "Giovanna Rossi" nel "2006" e si occupa soprattutto di "calzature".
+Il brand "Golden Style" è locato nello stand numero "200". Il brand "Golden Style" è stato fondato da "Chiara Bianchi" nel "2004" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Stellar Wave" è locato nello stand numero "286". Il brand "Stellar Wave" è stato fondato da "Andrea Mancini" nel "2015" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Urban Craft" è locato nello stand numero "129". Il brand "Urban Craft" è stato fondato da "Andrea Bianchi" nel "1999" e si occupa soprattutto di "denim".
+Il brand "Chic Edge" è locato nello stand numero "69". Il brand "Chic Edge" è stato fondato da "Marco Neri" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Elegant Craft" è locato nello stand numero "26". Il brand "Elegant Craft" è stato fondato da "Federica Gallo" nel "2018" e si occupa soprattutto di "intimo".
+Il brand "Bright Threads" è locato nello stand numero "207". Il brand "Bright Threads" è stato fondato da "Luca Gallo" nel "1971" e si occupa soprattutto di "accessori".
+Il brand "Fresh Style" è locato nello stand numero "48". Il brand "Fresh Style" è stato fondato da "Paola Gallo" nel "1979" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Vibe" è locato nello stand numero "56". Il brand "Golden Vibe" è stato fondato da "Andrea Mancini" nel "1970" e si occupa soprattutto di "sport".
+Il brand "Golden Lane" è locato nello stand numero "254". Il brand "Golden Lane" è stato fondato da "Federica Fontana" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Chic Look" è locato nello stand numero "293". Il brand "Chic Look" è stato fondato da "Giovanna Fontana" nel "1999" e si occupa soprattutto di "lusso".
+Il brand "Royal Essence" è locato nello stand numero "259". Il brand "Royal Essence" è stato fondato da "Marco Fontana" nel "1989" e si occupa soprattutto di "gioielli".
+Il brand "Fresh Vibe" è locato nello stand numero "12". Il brand "Fresh Vibe" è stato fondato da "Marco Germano" nel "2011" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Elegant Style" è locato nello stand numero "38". Il brand "Elegant Style" è stato fondato da "Luca Esposito" nel "2002" e si occupa soprattutto di "gioielli".
+Il brand "Stellar Vibe" è locato nello stand numero "286". Il brand "Stellar Vibe" è stato fondato da "Sofia Esposito" nel "2008" e si occupa soprattutto di "calzature".
+Il brand "Urban Wave" è locato nello stand numero "240". Il brand "Urban Wave" è stato fondato da "Andrea Gallo" nel "1974" e si occupa soprattutto di "outdoor".
+Il brand "Bright Threads" è locato nello stand numero "221". Il brand "Bright Threads" è stato fondato da "Marco Russo" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Dynamic Style" è locato nello stand numero "194". Il brand "Dynamic Style" è stato fondato da "Andrea Gallo" nel "2001" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Dynamic Style" è locato nello stand numero "43". Il brand "Dynamic Style" è stato fondato da "Francesco Gallo" nel "1991" e si occupa soprattutto di "outdoor".
+Il brand "Vivid Style" è locato nello stand numero "144". Il brand "Vivid Style" è stato fondato da "Francesco Germano" nel "1974" e si occupa soprattutto di "lusso".
+Il brand "Stellar Vibe" è locato nello stand numero "262". Il brand "Stellar Vibe" è stato fondato da "Federica Bianchi" nel "1995" e si occupa soprattutto di "sport".
+Il brand "Stellar Aura" è locato nello stand numero "259". Il brand "Stellar Aura" è stato fondato da "Federica Neri" nel "1995" e si occupa soprattutto di "intimo".
+Il brand "Fresh Look" è locato nello stand numero "127". Il brand "Fresh Look" è stato fondato da "Chiara Rossi" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Bright Threads" è locato nello stand numero "99". Il brand "Bright Threads" è stato fondato da "Federica Mancini" nel "2012" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Bright Craft" è locato nello stand numero "91". Il brand "Bright Craft" è stato fondato da "Elena Fontana" nel "1976" e si occupa soprattutto di "outdoor".
+Il brand "Urban Vibe" è locato nello stand numero "253". Il brand "Urban Vibe" è stato fondato da "Luca Mancini" nel "2004" e si occupa soprattutto di "outdoor".
+Il brand "Chic Lane" è locato nello stand numero "173". Il brand "Chic Lane" è stato fondato da "Sofia Fontana" nel "2010" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Look" è locato nello stand numero "129". Il brand "Chic Look" è stato fondato da "Chiara Gallo" nel "1980" e si occupa soprattutto di "calzature".
+Il brand "Fresh Style" è locato nello stand numero "152". Il brand "Fresh Style" è stato fondato da "Andrea Russo" nel "2013" e si occupa soprattutto di "intimo".
+Il brand "Dynamic Threads" è locato nello stand numero "172". Il brand "Dynamic Threads" è stato fondato da "Sofia Bianchi" nel "1988" e si occupa soprattutto di "accessori".
+Il brand "Bright Lane" è locato nello stand numero "253". Il brand "Bright Lane" è stato fondato da "Luca Esposito" nel "1992" e si occupa soprattutto di "lusso".
+Il brand "Urban Essence" è locato nello stand numero "242". Il brand "Urban Essence" è stato fondato da "Federica Bianchi" nel "2011" e si occupa soprattutto di "outdoor".
+Il brand "Chic Style" è locato nello stand numero "120". Il brand "Chic Style" è stato fondato da "Marco Neri" nel "2013" e si occupa soprattutto di "outdoor".
+Il brand "Fresh Threads" è locato nello stand numero "57". Il brand "Fresh Threads" è stato fondato da "Marco Germano" nel "1977" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Edge" è locato nello stand numero "18". Il brand "Dynamic Edge" è stato fondato da "Giovanna Bianchi" nel "1976" e si occupa soprattutto di "outdoor".
+Il brand "Golden Style" è locato nello stand numero "267". Il brand "Golden Style" è stato fondato da "Chiara Fontana" nel "1990" e si occupa soprattutto di "lusso".
+Il brand "Golden Essence" è locato nello stand numero "51". Il brand "Golden Essence" è stato fondato da "Giovanna Esposito" nel "2014" e si occupa soprattutto di "costumi".
+Il brand "Golden Look" è locato nello stand numero "225". Il brand "Golden Look" è stato fondato da "Paola Bianchi" nel "1971" e si occupa soprattutto di "gioielli".
+Il brand "Stellar Essence" è locato nello stand numero "185". Il brand "Stellar Essence" è stato fondato da "Giovanna Mancini" nel "1994" e si occupa soprattutto di "sport".
+Il brand "Stellar Vibe" è locato nello stand numero "64". Il brand "Stellar Vibe" è stato fondato da "Federica Rossi" nel "1993" e si occupa soprattutto di "intimo".
+Il brand "Elegant Craft" è locato nello stand numero "195". Il brand "Elegant Craft" è stato fondato da "Giovanna Gallo" nel "2001" e si occupa soprattutto di "intimo".
+Il brand "Fresh Wave" è locato nello stand numero "72". Il brand "Fresh Wave" è stato fondato da "Marco Neri" nel "2006" e si occupa soprattutto di "alta moda".
+Il brand "Bright Edge" è locato nello stand numero "284". Il brand "Bright Edge" è stato fondato da "Federica Russo" nel "1989" e si occupa soprattutto di "alta moda".
+Il brand "Royal Style" è locato nello stand numero "104". Il brand "Royal Style" è stato fondato da "Giovanna Germano" nel "1981" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Aura" è locato nello stand numero "287". Il brand "Urban Aura" è stato fondato da "Marco Gallo" nel "2002" e si occupa soprattutto di "costumi".
+Il brand "Vivid Aura" è locato nello stand numero "155". Il brand "Vivid Aura" è stato fondato da "Sofia Russo" nel "1989" e si occupa soprattutto di "lusso".
+Il brand "Elegant Vibe" è locato nello stand numero "290". Il brand "Elegant Vibe" è stato fondato da "Sofia Gallo" nel "1993" e si occupa soprattutto di "lusso".
+Il brand "Bright Edge" è locato nello stand numero "279". Il brand "Bright Edge" è stato fondato da "Chiara Bianchi" nel "1991" e si occupa soprattutto di "intimo".
+Il brand "Golden Style" è locato nello stand numero "48". Il brand "Golden Style" è stato fondato da "Paola Fontana" nel "2004" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Lane" è locato nello stand numero "20". Il brand "Fresh Lane" è stato fondato da "Giovanna Russo" nel "2020" e si occupa soprattutto di "costumi".
+Il brand "Golden Wave" è locato nello stand numero "279". Il brand "Golden Wave" è stato fondato da "Elena Gallo" nel "1998" e si occupa soprattutto di "sport".
+Il brand "Bright Look" è locato nello stand numero "258". Il brand "Bright Look" è stato fondato da "Federica Russo" nel "2005" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Aura" è locato nello stand numero "22". Il brand "Elegant Aura" è stato fondato da "Chiara Esposito" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Chic Threads" è locato nello stand numero "101". Il brand "Chic Threads" è stato fondato da "Paola Germano" nel "1976" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Essence" è locato nello stand numero "189". Il brand "Fresh Essence" è stato fondato da "Andrea Germano" nel "1976" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Vivid Aura" è locato nello stand numero "164". Il brand "Vivid Aura" è stato fondato da "Sofia Rossi" nel "1990" e si occupa soprattutto di "calzature".
+Il brand "Chic Edge" è locato nello stand numero "27". Il brand "Chic Edge" è stato fondato da "Elena Fontana" nel "1997" e si occupa soprattutto di "sport".
+Il brand "Royal Essence" è locato nello stand numero "284". Il brand "Royal Essence" è stato fondato da "Giovanna Gallo" nel "2005" e si occupa soprattutto di "accessori".
+Il brand "Dynamic Threads" è locato nello stand numero "107". Il brand "Dynamic Threads" è stato fondato da "Elena Neri" nel "1990" e si occupa soprattutto di "sport".
+Il brand "Royal Vibe" è locato nello stand numero "207". Il brand "Royal Vibe" è stato fondato da "Chiara Fontana" nel "2019" e si occupa soprattutto di "sport".
+Il brand "Bright Style" è locato nello stand numero "300". Il brand "Bright Style" è stato fondato da "Francesco Esposito" nel "1998" e si occupa soprattutto di "alta moda".
+Il brand "Chic Lane" è locato nello stand numero "284". Il brand "Chic Lane" è stato fondato da "Federica Neri" nel "1984" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Wave" è locato nello stand numero "72". Il brand "Vivid Wave" è stato fondato da "Paola Esposito" nel "1991" e si occupa soprattutto di "calzature".
+Il brand "Golden Aura" è locato nello stand numero "79". Il brand "Golden Aura" è stato fondato da "Marco Neri" nel "2014" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Craft" è locato nello stand numero "98". Il brand "Dynamic Craft" è stato fondato da "Sofia Gallo" nel "2011" e si occupa soprattutto di "outdoor".
+Il brand "Chic Essence" è locato nello stand numero "101". Il brand "Chic Essence" è stato fondato da "Andrea Gallo" nel "2011" e si occupa soprattutto di "lusso".
+Il brand "Bright Essence" è locato nello stand numero "240". Il brand "Bright Essence" è stato fondato da "Luca Germano" nel "1998" e si occupa soprattutto di "calzature".
+Il brand "Urban Look" è locato nello stand numero "114". Il brand "Urban Look" è stato fondato da "Chiara Mancini" nel "1984" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Threads" è locato nello stand numero "213". Il brand "Golden Threads" è stato fondato da "Francesco Mancini" nel "2006" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Threads" è locato nello stand numero "230". Il brand "Vivid Threads" è stato fondato da "Elena Neri" nel "1977" e si occupa soprattutto di "outdoor".
+Il brand "Golden Essence" è locato nello stand numero "126". Il brand "Golden Essence" è stato fondato da "Sofia Esposito" nel "2002" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Stellar Vibe" è locato nello stand numero "263". Il brand "Stellar Vibe" è stato fondato da "Paola Rossi" nel "1999" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Lane" è locato nello stand numero "146". Il brand "Fresh Lane" è stato fondato da "Federica Bianchi" nel "2009" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Fresh Threads" è locato nello stand numero "122". Il brand "Fresh Threads" è stato fondato da "Luca Fontana" nel "1994" e si occupa soprattutto di "lusso".
+Il brand "Chic Threads" è locato nello stand numero "222". Il brand "Chic Threads" è stato fondato da "Giovanna Neri" nel "1979" e si occupa soprattutto di "accessori".
+Il brand "Urban Craft" è locato nello stand numero "7". Il brand "Urban Craft" è stato fondato da "Elena Rossi" nel "2019" e si occupa soprattutto di "calzature".
+Il brand "Chic Essence" è locato nello stand numero "85". Il brand "Chic Essence" è stato fondato da "Francesco Mancini" nel "2016" e si occupa soprattutto di "intimo".
+Il brand "Royal Essence" è locato nello stand numero "130". Il brand "Royal Essence" è stato fondato da "Sofia Fontana" nel "1995" e si occupa soprattutto di "denim".
+Il brand "Bright Wave" è locato nello stand numero "76". Il brand "Bright Wave" è stato fondato da "Andrea Russo" nel "1999" e si occupa soprattutto di "lusso".
+Il brand "Urban Wave" è locato nello stand numero "126". Il brand "Urban Wave" è stato fondato da "Paola Gallo" nel "1983" e si occupa soprattutto di "outdoor".
+Il brand "Dynamic Threads" è locato nello stand numero "32". Il brand "Dynamic Threads" è stato fondato da "Paola Fontana" nel "1970" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Fresh Wave" è locato nello stand numero "129". Il brand "Fresh Wave" è stato fondato da "Andrea Rossi" nel "1988" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Royal Look" è locato nello stand numero "257". Il brand "Royal Look" è stato fondato da "Luca Russo" nel "2003" e si occupa soprattutto di "intimo".
+Il brand "Chic Wave" è locato nello stand numero "62". Il brand "Chic Wave" è stato fondato da "Andrea Russo" nel "1987" e si occupa soprattutto di "calzature".
+Il brand "Elegant Vibe" è locato nello stand numero "34". Il brand "Elegant Vibe" è stato fondato da "Chiara Fontana" nel "2002" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Golden Essence" è locato nello stand numero "232". Il brand "Golden Essence" è stato fondato da "Luca Rossi" nel "1971" e si occupa soprattutto di "calzature".
+Il brand "Fresh Vibe" è locato nello stand numero "25". Il brand "Fresh Vibe" è stato fondato da "Paola Gallo" nel "2019" e si occupa soprattutto di "sport".
+Il brand "Vivid Wave" è locato nello stand numero "52". Il brand "Vivid Wave" è stato fondato da "Chiara Mancini" nel "1984" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Style" è locato nello stand numero "195". Il brand "Fresh Style" è stato fondato da "Luca Mancini" nel "1983" e si occupa soprattutto di "denim".
+Il brand "Stellar Threads" è locato nello stand numero "276". Il brand "Stellar Threads" è stato fondato da "Elena Mancini" nel "1996" e si occupa soprattutto di "sport".
+Il brand "Dynamic Vibe" è locato nello stand numero "271". Il brand "Dynamic Vibe" è stato fondato da "Chiara Neri" nel "2011" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Stellar Threads" è locato nello stand numero "299". Il brand "Stellar Threads" è stato fondato da "Elena Rossi" nel "2018" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Vibe" è locato nello stand numero "177". Il brand "Vivid Vibe" è stato fondato da "Luca Mancini" nel "1981" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Style" è locato nello stand numero "182". Il brand "Urban Style" è stato fondato da "Giovanna Rossi" nel "1986" e si occupa soprattutto di "lusso".
+Il brand "Urban Threads" è locato nello stand numero "135". Il brand "Urban Threads" è stato fondato da "Luca Russo" nel "1996" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Edge" è locato nello stand numero "164". Il brand "Royal Edge" è stato fondato da "Francesco Rossi" nel "1980" e si occupa soprattutto di "accessori".
+Il brand "Royal Wave" è locato nello stand numero "141". Il brand "Royal Wave" è stato fondato da "Luca Rossi" nel "1983" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Look" è locato nello stand numero "83". Il brand "Royal Look" è stato fondato da "Andrea Mancini" nel "1976" e si occupa soprattutto di "outdoor".
+Il brand "Stellar Craft" è locato nello stand numero "66". Il brand "Stellar Craft" è stato fondato da "Chiara Germano" nel "1993" e si occupa soprattutto di "intimo".
+Il brand "Royal Essence" è locato nello stand numero "22". Il brand "Royal Essence" è stato fondato da "Chiara Rossi" nel "1972" e si occupa soprattutto di "lusso".
+Il brand "Stellar Craft" è locato nello stand numero "21". Il brand "Stellar Craft" è stato fondato da "Marco Germano" nel "1981" e si occupa soprattutto di "lusso".
+Il brand "Bright Lane" è locato nello stand numero "98". Il brand "Bright Lane" è stato fondato da "Marco Russo" nel "1976" e si occupa soprattutto di "costumi".
+Il brand "Chic Edge" è locato nello stand numero "257". Il brand "Chic Edge" è stato fondato da "Marco Esposito" nel "1977" e si occupa soprattutto di "costumi".
+Il brand "Chic Aura" è locato nello stand numero "174". Il brand "Chic Aura" è stato fondato da "Sofia Mancini" nel "1996" e si occupa soprattutto di "calzature".
+Il brand "Chic Lane" è locato nello stand numero "63". Il brand "Chic Lane" è stato fondato da "Federica Bianchi" nel "2009" e si occupa soprattutto di "lusso".
+Il brand "Bright Lane" è locato nello stand numero "35". Il brand "Bright Lane" è stato fondato da "Francesco Rossi" nel "1983" e si occupa soprattutto di "lusso".
+Il brand "Bright Essence" è locato nello stand numero "204". Il brand "Bright Essence" è stato fondato da "Chiara Neri" nel "2005" e si occupa soprattutto di "lusso".
+Il brand "Urban Lane" è locato nello stand numero "145". Il brand "Urban Lane" è stato fondato da "Giovanna Esposito" nel "2020" e si occupa soprattutto di "calzature".
+Il brand "Elegant Aura" è locato nello stand numero "284". Il brand "Elegant Aura" è stato fondato da "Francesco Russo" nel "1978" e si occupa soprattutto di "alta moda".
+Il brand "Dynamic Lane" è locato nello stand numero "293". Il brand "Dynamic Lane" è stato fondato da "Luca Esposito" nel "2018" e si occupa soprattutto di "costumi".
+Il brand "Golden Wave" è locato nello stand numero "30". Il brand "Golden Wave" è stato fondato da "Sofia Neri" nel "2010" e si occupa soprattutto di "accessori".
+Il brand "Vivid Wave" è locato nello stand numero "278". Il brand "Vivid Wave" è stato fondato da "Sofia Bianchi" nel "1985" e si occupa soprattutto di "lusso".
+Il brand "Elegant Style" è locato nello stand numero "38". Il brand "Elegant Style" è stato fondato da "Chiara Rossi" nel "1974" e si occupa soprattutto di "intimo".
+Il brand "Bright Essence" è locato nello stand numero "141". Il brand "Bright Essence" è stato fondato da "Chiara Neri" nel "1973" e si occupa soprattutto di "calzature".
+Il brand "Elegant Look" è locato nello stand numero "229". Il brand "Elegant Look" è stato fondato da "Chiara Mancini" nel "2003" e si occupa soprattutto di "denim".
+Il brand "Royal Essence" è locato nello stand numero "209". Il brand "Royal Essence" è stato fondato da "Elena Gallo" nel "2011" e si occupa soprattutto di "intimo".
+Il brand "Fresh Wave" è locato nello stand numero "87". Il brand "Fresh Wave" è stato fondato da "Giovanna Rossi" nel "2010" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Royal Wave" è locato nello stand numero "163". Il brand "Royal Wave" è stato fondato da "Andrea Gallo" nel "2015" e si occupa soprattutto di "accessori".
+Il brand "Elegant Lane" è locato nello stand numero "146". Il brand "Elegant Lane" è stato fondato da "Francesco Fontana" nel "2016" e si occupa soprattutto di "accessori".
+Il brand "Elegant Style" è locato nello stand numero "85". Il brand "Elegant Style" è stato fondato da "Sofia Bianchi" nel "1984" e si occupa soprattutto di "lusso".
+Il brand "Royal Edge" è locato nello stand numero "161". Il brand "Royal Edge" è stato fondato da "Elena Germano" nel "1993" e si occupa soprattutto di "denim".
+Il brand "Vivid Look" è locato nello stand numero "140". Il brand "Vivid Look" è stato fondato da "Federica Gallo" nel "2008" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Chic Essence" è locato nello stand numero "186". Il brand "Chic Essence" è stato fondato da "Giovanna Bianchi" nel "1975" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Stellar Style" è locato nello stand numero "232". Il brand "Stellar Style" è stato fondato da "Sofia Fontana" nel "1971" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Essence" è locato nello stand numero "60". Il brand "Urban Essence" è stato fondato da "Giovanna Esposito" nel "1977" e si occupa soprattutto di "alta moda".
+Il brand "Vivid Craft" è locato nello stand numero "145". Il brand "Vivid Craft" è stato fondato da "Francesco Fontana" nel "2000" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Vivid Aura" è locato nello stand numero "158". Il brand "Vivid Aura" è stato fondato da "Giovanna Bianchi" nel "1985" e si occupa soprattutto di "calzature".
+Il brand "Urban Look" è locato nello stand numero "261". Il brand "Urban Look" è stato fondato da "Elena Germano" nel "1983" e si occupa soprattutto di "alta moda".
+Il brand "Elegant Essence" è locato nello stand numero "156". Il brand "Elegant Essence" è stato fondato da "Sofia Russo" nel "1994" e si occupa soprattutto di "outdoor".
+Il brand "Elegant Craft" è locato nello stand numero "257". Il brand "Elegant Craft" è stato fondato da "Sofia Germano" nel "2014" e si occupa soprattutto di "intimo".
+Il brand "Golden Style" è locato nello stand numero "291". Il brand "Golden Style" è stato fondato da "Paola Neri" nel "2000" e si occupa soprattutto di "accessori".
+Il brand "Chic Look" è locato nello stand numero "105". Il brand "Chic Look" è stato fondato da "Marco Esposito" nel "1971" e si occupa soprattutto di "gioielli".
+Il brand "Urban Threads" è locato nello stand numero "38". Il brand "Urban Threads" è stato fondato da "Paola Rossi" nel "1987" e si occupa soprattutto di "costumi".
+Il brand "Chic Style" è locato nello stand numero "230". Il brand "Chic Style" è stato fondato da "Elena Gallo" nel "1987" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Look" è locato nello stand numero "220". Il brand "Elegant Look" è stato fondato da "Chiara Esposito" nel "1976" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Royal Craft" è locato nello stand numero "222". Il brand "Royal Craft" è stato fondato da "Giovanna Gallo" nel "2011" e si occupa soprattutto di "costumi".
+Il brand "Elegant Look" è locato nello stand numero "183". Il brand "Elegant Look" è stato fondato da "Elena Bianchi" nel "2006" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Essence" è locato nello stand numero "31". Il brand "Dynamic Essence" è stato fondato da "Sofia Mancini" nel "1987" e si occupa soprattutto di "costumi".
+Il brand "Dynamic Style" è locato nello stand numero "263". Il brand "Dynamic Style" è stato fondato da "Paola Bianchi" nel "1981" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Style" è locato nello stand numero "268". Il brand "Elegant Style" è stato fondato da "Marco Fontana" nel "2009" e si occupa soprattutto di "sport".
+Il brand "Elegant Look" è locato nello stand numero "103". Il brand "Elegant Look" è stato fondato da "Andrea Esposito" nel "1998" e si occupa soprattutto di "calzature".
+Il brand "Golden Essence" è locato nello stand numero "67". Il brand "Golden Essence" è stato fondato da "Giovanna Germano" nel "1998" e si occupa soprattutto di "gioielli".
+Il brand "Stellar Edge" è locato nello stand numero "47". Il brand "Stellar Edge" è stato fondato da "Sofia Mancini" nel "2006" e si occupa soprattutto di "intimo".
+Il brand "Royal Edge" è locato nello stand numero "242". Il brand "Royal Edge" è stato fondato da "Marco Bianchi" nel "1989" e si occupa soprattutto di "lusso".
+Il brand "Royal Vibe" è locato nello stand numero "217". Il brand "Royal Vibe" è stato fondato da "Sofia Gallo" nel "1982" e si occupa soprattutto di "sport".
+Il brand "Fresh Aura" è locato nello stand numero "232". Il brand "Fresh Aura" è stato fondato da "Elena Mancini" nel "1987" e si occupa soprattutto di "accessori".
+Il brand "Urban Vibe" è locato nello stand numero "32". Il brand "Urban Vibe" è stato fondato da "Sofia Rossi" nel "2005" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Lane" è locato nello stand numero "186". Il brand "Fresh Lane" è stato fondato da "Luca Fontana" nel "2015" e si occupa soprattutto di "gioielli".
+Il brand "Royal Threads" è locato nello stand numero "193". Il brand "Royal Threads" è stato fondato da "Francesco Mancini" nel "1979" e si occupa soprattutto di "calzature".
+Il brand "Vivid Edge" è locato nello stand numero "25". Il brand "Vivid Edge" è stato fondato da "Paola Esposito" nel "1987" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dragon" è locato nello stand numero "7". Il brand "Dragon" è stato fondato da "Akira" nel "1984" e si occupa soprattutto di "anime".
+Il brand "Stellar Threads" è locato nello stand numero "240". Il brand "Stellar Threads" è stato fondato da "Paola Gallo" nel "1976" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Aura" è locato nello stand numero "156". Il brand "Urban Aura" è stato fondato da "Andrea Bianchi" nel "1982" e si occupa soprattutto di "outdoor".
+Il brand "Royal Vibe" è locato nello stand numero "262". Il brand "Royal Vibe" è stato fondato da "Federica Gallo" nel "1998" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Threads" è locato nello stand numero "227". Il brand "Fresh Threads" è stato fondato da "Sofia Germano" nel "2010" e si occupa soprattutto di "accessori".
+Il brand "Urban Threads" è locato nello stand numero "224". Il brand "Urban Threads" è stato fondato da "Sofia Mancini" nel "1988" e si occupa soprattutto di "accessori".
+Il brand "Stellar Wave" è locato nello stand numero "2". Il brand "Stellar Wave" è stato fondato da "Giovanna Russo" nel "2009" e si occupa soprattutto di "outdoor".
+Il brand "Elegant Wave" è locato nello stand numero "143". Il brand "Elegant Wave" è stato fondato da "Paola Fontana" nel "2017" e si occupa soprattutto di "sport".
+Il brand "Chic Vibe" è locato nello stand numero "139". Il brand "Chic Vibe" è stato fondato da "Luca Bianchi" nel "1972" e si occupa soprattutto di "gioielli".
+Il brand "Elegant Lane" è locato nello stand numero "114". Il brand "Elegant Lane" è stato fondato da "Paola Gallo" nel "1990" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Urban Threads" è locato nello stand numero "219". Il brand "Urban Threads" è stato fondato da "Marco Rossi" nel "1987" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Vivid Wave" è locato nello stand numero "254". Il brand "Vivid Wave" è stato fondato da "Elena Rossi" nel "1996" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dynamic Wave" è locato nello stand numero "261". Il brand "Dynamic Wave" è stato fondato da "Andrea Mancini" nel "2010" e si occupa soprattutto di "calzature".
+Il brand "Chic Threads" è locato nello stand numero "217". Il brand "Chic Threads" è stato fondato da "Federica Bianchi" nel "1993" e si occupa soprattutto di "gioielli".
+Il brand "Bright Look" è locato nello stand numero "74". Il brand "Bright Look" è stato fondato da "Andrea Germano" nel "1984" e si occupa soprattutto di "costumi".
+Il brand "Chic Threads" è locato nello stand numero "198". Il brand "Chic Threads" è stato fondato da "Giovanna Russo" nel "2006" e si occupa soprattutto di "accessori".
+Il brand "Urban Craft" è locato nello stand numero "3". Il brand "Urban Craft" è stato fondato da "Giovanna Germano" nel "1978" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Chic Vibe" è locato nello stand numero "69". Il brand "Chic Vibe" è stato fondato da "Paola Rossi" nel "2010" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Vivid Essence" è locato nello stand numero "233". Il brand "Vivid Essence" è stato fondato da "Andrea Esposito" nel "1975" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Royal Style" è locato nello stand numero "165". Il brand "Royal Style" è stato fondato da "Paola Germano" nel "2008" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Threads" è locato nello stand numero "80". Il brand "Fresh Threads" è stato fondato da "Giovanna Germano" nel "2015" e si occupa soprattutto di "sport".
+Il brand "Dynamic Aura" è locato nello stand numero "80". Il brand "Dynamic Aura" è stato fondato da "Andrea Gallo" nel "2011" e si occupa soprattutto di "sport".
+Il brand "Chic Edge" è locato nello stand numero "68". Il brand "Chic Edge" è stato fondato da "Federica Bianchi" nel "2000" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Lane" è locato nello stand numero "252". Il brand "Chic Lane" è stato fondato da "Sofia Gallo" nel "1971" e si occupa soprattutto di "alta moda".
+Il brand "Stellar Aura" è locato nello stand numero "211". Il brand "Stellar Aura" è stato fondato da "Luca Bianchi" nel "1996" e si occupa soprattutto di "calzature".
+Il brand "Dynamic Aura" è locato nello stand numero "93". Il brand "Dynamic Aura" è stato fondato da "Luca Russo" nel "1998" e si occupa soprattutto di "denim".
+Il brand "Urban Aura" è locato nello stand numero "122". Il brand "Urban Aura" è stato fondato da "Giovanna Gallo" nel "2017" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Craft" è locato nello stand numero "198". Il brand "Fresh Craft" è stato fondato da "Elena Gallo" nel "1977" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Royal Essence" è locato nello stand numero "116". Il brand "Royal Essence" è stato fondato da "Marco Mancini" nel "1997" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Lane" è locato nello stand numero "203". Il brand "Dynamic Lane" è stato fondato da "Luca Gallo" nel "2014" e si occupa soprattutto di "alta moda".
+Il brand "Stellar Essence" è locato nello stand numero "127". Il brand "Stellar Essence" è stato fondato da "Marco Fontana" nel "1985" e si occupa soprattutto di "sport".
+Il brand "Elegant Style" è locato nello stand numero "23". Il brand "Elegant Style" è stato fondato da "Federica Germano" nel "1983" e si occupa soprattutto di "gioielli".
+Il brand "Elegant Craft" è locato nello stand numero "210". Il brand "Elegant Craft" è stato fondato da "Sofia Gallo" nel "1988" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Fresh Vibe" è locato nello stand numero "13". Il brand "Fresh Vibe" è stato fondato da "Marco Gallo" nel "1995" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Golden Lane" è locato nello stand numero "47". Il brand "Golden Lane" è stato fondato da "Elena Germano" nel "1988" e si occupa soprattutto di "lusso".
+Il brand "Dynamic Wave" è locato nello stand numero "137". Il brand "Dynamic Wave" è stato fondato da "Paola Neri" nel "1996" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Urban Style" è locato nello stand numero "127". Il brand "Urban Style" è stato fondato da "Francesco Rossi" nel "1996" e si occupa soprattutto di "outdoor".
+Il brand "Dynamic Lane" è locato nello stand numero "203". Il brand "Dynamic Lane" è stato fondato da "Paola Mancini" nel "2015" e si occupa soprattutto di "denim".
+Il brand "Golden Lane" è locato nello stand numero "91". Il brand "Golden Lane" è stato fondato da "Paola Neri" nel "1996" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Essence" è locato nello stand numero "220". Il brand "Vivid Essence" è stato fondato da "Sofia Gallo" nel "2020" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Fresh Aura" è locato nello stand numero "103". Il brand "Fresh Aura" è stato fondato da "Marco Russo" nel "1972" e si occupa soprattutto di "gioielli".
+Il brand "Chic Look" è locato nello stand numero "245". Il brand "Chic Look" è stato fondato da "Giovanna Neri" nel "2005" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dynamic Lane" è locato nello stand numero "9". Il brand "Dynamic Lane" è stato fondato da "Andrea Fontana" nel "2006" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Royal Style" è locato nello stand numero "13". Il brand "Royal Style" è stato fondato da "Elena Esposito" nel "1980" e si occupa soprattutto di "lusso".
+Il brand "Bright Essence" è locato nello stand numero "120". Il brand "Bright Essence" è stato fondato da "Marco Mancini" nel "1979" e si occupa soprattutto di "alta moda".
+Il brand "Urban Threads" è locato nello stand numero "110". Il brand "Urban Threads" è stato fondato da "Paola Rossi" nel "1986" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Threads" è locato nello stand numero "273". Il brand "Fresh Threads" è stato fondato da "Francesco Gallo" nel "2004" e si occupa soprattutto di "lusso".
+Il brand "Golden Wave" è locato nello stand numero "291". Il brand "Golden Wave" è stato fondato da "Sofia Russo" nel "1990" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Aura" è locato nello stand numero "230". Il brand "Fresh Aura" è stato fondato da "Paola Russo" nel "1987" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Chic Style" è locato nello stand numero "98". Il brand "Chic Style" è stato fondato da "Paola Bianchi" nel "2007" e si occupa soprattutto di "costumi".
+Il brand "Golden Edge" è locato nello stand numero "203". Il brand "Golden Edge" è stato fondato da "Paola Gallo" nel "1992" e si occupa soprattutto di "sport".
+Il brand "Stellar Essence" è locato nello stand numero "269". Il brand "Stellar Essence" è stato fondato da "Federica Gallo" nel "2015" e si occupa soprattutto di "intimo".
+Il brand "Royal Aura" è locato nello stand numero "145". Il brand "Royal Aura" è stato fondato da "Elena Bianchi" nel "1978" e si occupa soprattutto di "calzature".
+Il brand "Fresh Wave" è locato nello stand numero "274". Il brand "Fresh Wave" è stato fondato da "Paola Russo" nel "1992" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Dynamic Vibe" è locato nello stand numero "239". Il brand "Dynamic Vibe" è stato fondato da "Andrea Gallo" nel "1980" e si occupa soprattutto di "accessori".
+Il brand "Chic Wave" è locato nello stand numero "242". Il brand "Chic Wave" è stato fondato da "Francesco Esposito" nel "1992" e si occupa soprattutto di "sport".
+Il brand "Dynamic Essence" è locato nello stand numero "47". Il brand "Dynamic Essence" è stato fondato da "Sofia Mancini" nel "1988" e si occupa soprattutto di "calzature".
+Il brand "Elegant Look" è locato nello stand numero "189". Il brand "Elegant Look" è stato fondato da "Francesco Gallo" nel "2013" e si occupa soprattutto di "denim".
+Il brand "Royal Threads" è locato nello stand numero "201". Il brand "Royal Threads" è stato fondato da "Chiara Mancini" nel "1987" e si occupa soprattutto di "costumi".
+Il brand "Dynamic Vibe" è locato nello stand numero "189". Il brand "Dynamic Vibe" è stato fondato da "Giovanna Mancini" nel "2004" e si occupa soprattutto di "calzature".
+Il brand "Royal Aura" è locato nello stand numero "27". Il brand "Royal Aura" è stato fondato da "Elena Bianchi" nel "1999" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Stellar Look" è locato nello stand numero "265". Il brand "Stellar Look" è stato fondato da "Andrea Mancini" nel "2006" e si occupa soprattutto di "alta moda".
+Il brand "Chic Vibe" è locato nello stand numero "278". Il brand "Chic Vibe" è stato fondato da "Andrea Germano" nel "2010" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Threads" è locato nello stand numero "172". Il brand "Fresh Threads" è stato fondato da "Luca Esposito" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Elegant Vibe" è locato nello stand numero "31". Il brand "Elegant Vibe" è stato fondato da "Federica Fontana" nel "2010" e si occupa soprattutto di "lusso".
+Il brand "Vivid Lane" è locato nello stand numero "221". Il brand "Vivid Lane" è stato fondato da "Giovanna Gallo" nel "2005" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Stellar Edge" è locato nello stand numero "67". Il brand "Stellar Edge" è stato fondato da "Giovanna Rossi" nel "2004" e si occupa soprattutto di "calzature".
+Il brand "Urban Craft" è locato nello stand numero "13". Il brand "Urban Craft" è stato fondato da "Luca Gallo" nel "2002" e si occupa soprattutto di "gioielli".
+Il brand "Chic Aura" è locato nello stand numero "245". Il brand "Chic Aura" è stato fondato da "Elena Russo" nel "2019" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Look" è locato nello stand numero "100". Il brand "Chic Look" è stato fondato da "Francesco Rossi" nel "1990" e si occupa soprattutto di "denim".
+Il brand "Bright Essence" è locato nello stand numero "245". Il brand "Bright Essence" è stato fondato da "Andrea Gallo" nel "2000" e si occupa soprattutto di "calzature".
+Il brand "Fresh Threads" è locato nello stand numero "45". Il brand "Fresh Threads" è stato fondato da "Federica Gallo" nel "2013" e si occupa soprattutto di "lusso".
+Il brand "Urban Lane" è locato nello stand numero "73". Il brand "Urban Lane" è stato fondato da "Francesco Rossi" nel "1993" e si occupa soprattutto di "sport".
+Il brand "Dynamic Aura" è locato nello stand numero "283". Il brand "Dynamic Aura" è stato fondato da "Elena Rossi" nel "2004" e si occupa soprattutto di "outdoor".
+Il brand "Golden Edge" è locato nello stand numero "254". Il brand "Golden Edge" è stato fondato da "Marco Russo" nel "2019" e si occupa soprattutto di "intimo".
+Il brand "Vivid Vibe" è locato nello stand numero "146". Il brand "Vivid Vibe" è stato fondato da "Federica Germano" nel "1979" e si occupa soprattutto di "calzature".
+Il brand "Stellar Aura" è locato nello stand numero "124". Il brand "Stellar Aura" è stato fondato da "Giovanna Gallo" nel "1999" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Essence" è locato nello stand numero "260". Il brand "Royal Essence" è stato fondato da "Sofia Gallo" nel "2002" e si occupa soprattutto di "intimo".
+Il brand "Golden Aura" è locato nello stand numero "15". Il brand "Golden Aura" è stato fondato da "Paola Fontana" nel "1982" e si occupa soprattutto di "intimo".
+Il brand "Bright Craft" è locato nello stand numero "163". Il brand "Bright Craft" è stato fondato da "Federica Gallo" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Golden Style" è locato nello stand numero "3". Il brand "Golden Style" è stato fondato da "Francesco Russo" nel "1998" e si occupa soprattutto di "denim".
+Il brand "Chic Edge" è locato nello stand numero "206". Il brand "Chic Edge" è stato fondato da "Elena Rossi" nel "1988" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Aura" è locato nello stand numero "53". Il brand "Fresh Aura" è stato fondato da "Marco Germano" nel "2015" e si occupa soprattutto di "intimo".
+Il brand "Fresh Craft" è locato nello stand numero "11". Il brand "Fresh Craft" è stato fondato da "Elena Germano" nel "1994" e si occupa soprattutto di "lusso".
+Il brand "Golden Essence" è locato nello stand numero "1". Il brand "Golden Essence" è stato fondato da "Federica Russo" nel "1986" e si occupa soprattutto di "intimo".
+Il brand "Golden Essence" è locato nello stand numero "281". Il brand "Golden Essence" è stato fondato da "Federica Bianchi" nel "1994" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Vibe" è locato nello stand numero "188". Il brand "Golden Vibe" è stato fondato da "Andrea Gallo" nel "1997" e si occupa soprattutto di "alta moda".
+Il brand "Bright Style" è locato nello stand numero "215". Il brand "Bright Style" è stato fondato da "Francesco Gallo" nel "2004" e si occupa soprattutto di "calzature".
+Il brand "Fresh Look" è locato nello stand numero "277". Il brand "Fresh Look" è stato fondato da "Chiara Mancini" nel "1986" e si occupa soprattutto di "costumi".
+Il brand "Vivid Wave" è locato nello stand numero "212". Il brand "Vivid Wave" è stato fondato da "Chiara Gallo" nel "1993" e si occupa soprattutto di "intimo".
+Il brand "Chic Threads" è locato nello stand numero "103". Il brand "Chic Threads" è stato fondato da "Chiara Rossi" nel "1985" e si occupa soprattutto di "alta moda".
+Il brand "Royal Style" è locato nello stand numero "71". Il brand "Royal Style" è stato fondato da "Marco Germano" nel "1986" e si occupa soprattutto di "outdoor".
+Il brand "Stellar Edge" è locato nello stand numero "272". Il brand "Stellar Edge" è stato fondato da "Francesco Bianchi" nel "1999" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Bright Wave" è locato nello stand numero "118". Il brand "Bright Wave" è stato fondato da "Elena Mancini" nel "2012" e si occupa soprattutto di "intimo".
+Il brand "Fresh Style" è locato nello stand numero "134". Il brand "Fresh Style" è stato fondato da "Federica Gallo" nel "1995" e si occupa soprattutto di "intimo".
+Il brand "Urban Edge" è locato nello stand numero "83". Il brand "Urban Edge" è stato fondato da "Sofia Neri" nel "1991" e si occupa soprattutto di "alta moda".
+Il brand "Stellar Craft" è locato nello stand numero "26". Il brand "Stellar Craft" è stato fondato da "Paola Neri" nel "2017" e si occupa soprattutto di "sport".
+Il brand "Bright Lane" è locato nello stand numero "149". Il brand "Bright Lane" è stato fondato da "Chiara Neri" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Dynamic Threads" è locato nello stand numero "265". Il brand "Dynamic Threads" è stato fondato da "Francesco Esposito" nel "1971" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Chic Wave" è locato nello stand numero "158". Il brand "Chic Wave" è stato fondato da "Sofia Russo" nel "1983" e si occupa soprattutto di "alta moda".
+Il brand "Royal Lane" è locato nello stand numero "101". Il brand "Royal Lane" è stato fondato da "Francesco Mancini" nel "2019" e si occupa soprattutto di "outdoor".
+Il brand "Fresh Craft" è locato nello stand numero "121". Il brand "Fresh Craft" è stato fondato da "Marco Bianchi" nel "1991" e si occupa soprattutto di "outdoor".
+Il brand "Royal Lane" è locato nello stand numero "66". Il brand "Royal Lane" è stato fondato da "Francesco Gallo" nel "2019" e si occupa soprattutto di "gioielli".
+Il brand "Royal Essence" è locato nello stand numero "33". Il brand "Royal Essence" è stato fondato da "Paola Bianchi" nel "2011" e si occupa soprattutto di "lusso".
+Il brand "Stellar Vibe" è locato nello stand numero "282". Il brand "Stellar Vibe" è stato fondato da "Elena Rossi" nel "2009" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Stellar Lane" è locato nello stand numero "199". Il brand "Stellar Lane" è stato fondato da "Marco Russo" nel "1971" e si occupa soprattutto di "calzature".
+Il brand "Fresh Lane" è locato nello stand numero "116". Il brand "Fresh Lane" è stato fondato da "Luca Gallo" nel "2005" e si occupa soprattutto di "intimo".
+Il brand "Bright Look" è locato nello stand numero "137". Il brand "Bright Look" è stato fondato da "Marco Fontana" nel "1976" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Lane" è locato nello stand numero "122". Il brand "Chic Lane" è stato fondato da "Paola Mancini" nel "2008" e si occupa soprattutto di "costumi".
+Il brand "Fresh Threads" è locato nello stand numero "1". Il brand "Fresh Threads" è stato fondato da "Marco Germano" nel "1976" e si occupa soprattutto di "calzature".
+Il brand "Vivid Edge" è locato nello stand numero "149". Il brand "Vivid Edge" è stato fondato da "Francesco Gallo" nel "1993" e si occupa soprattutto di "costumi".
+Il brand "Elegant Look" è locato nello stand numero "83". Il brand "Elegant Look" è stato fondato da "Sofia Germano" nel "1994" e si occupa soprattutto di "lusso".
+Il brand "Royal Lane" è locato nello stand numero "285". Il brand "Royal Lane" è stato fondato da "Paola Germano" nel "1980" e si occupa soprattutto di "lusso".
+Il brand "Fresh Lane" è locato nello stand numero "242". Il brand "Fresh Lane" è stato fondato da "Federica Gallo" nel "2006" e si occupa soprattutto di "intimo".
+Il brand "Urban Lane" è locato nello stand numero "132". Il brand "Urban Lane" è stato fondato da "Andrea Gallo" nel "1986" e si occupa soprattutto di "sport".
+Il brand "Royal Threads" è locato nello stand numero "163". Il brand "Royal Threads" è stato fondato da "Luca Bianchi" nel "1985" e si occupa soprattutto di "intimo".
+Il brand "Elegant Style" è locato nello stand numero "157". Il brand "Elegant Style" è stato fondato da "Francesco Russo" nel "2015" e si occupa soprattutto di "costumi".
+Il brand "Urban Edge" è locato nello stand numero "211". Il brand "Urban Edge" è stato fondato da "Luca Neri" nel "1978" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dynamic Lane" è locato nello stand numero "228". Il brand "Dynamic Lane" è stato fondato da "Andrea Bianchi" nel "1971" e si occupa soprattutto di "calzature".
+Il brand "Golden Wave" è locato nello stand numero "11". Il brand "Golden Wave" è stato fondato da "Giovanna Gallo" nel "1995" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Chic Essence" è locato nello stand numero "204". Il brand "Chic Essence" è stato fondato da "Andrea Neri" nel "1995" e si occupa soprattutto di "alta moda".
+Il brand "Chic Lane" è locato nello stand numero "209". Il brand "Chic Lane" è stato fondato da "Marco Esposito" nel "2008" e si occupa soprattutto di "denim".
+Il brand "Fresh Essence" è locato nello stand numero "288". Il brand "Fresh Essence" è stato fondato da "Marco Mancini" nel "1983" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Threads" è locato nello stand numero "275". Il brand "Elegant Threads" è stato fondato da "Marco Esposito" nel "2013" e si occupa soprattutto di "lusso".
+Il brand "Vivid Look" è locato nello stand numero "219". Il brand "Vivid Look" è stato fondato da "Andrea Germano" nel "2002" e si occupa soprattutto di "lusso".
+Il brand "Dynamic Lane" è locato nello stand numero "222". Il brand "Dynamic Lane" è stato fondato da "Sofia Gallo" nel "1995" e si occupa soprattutto di "alta moda".
+Il brand "Dynamic Vibe" è locato nello stand numero "25". Il brand "Dynamic Vibe" è stato fondato da "Luca Gallo" nel "1971" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Bright Lane" è locato nello stand numero "73". Il brand "Bright Lane" è stato fondato da "Giovanna Fontana" nel "2017" e si occupa soprattutto di "gioielli".
+Il brand "Golden Aura" è locato nello stand numero "232". Il brand "Golden Aura" è stato fondato da "Giovanna Mancini" nel "1999" e si occupa soprattutto di "denim".
+Il brand "Bright Edge" è locato nello stand numero "10". Il brand "Bright Edge" è stato fondato da "Giovanna Neri" nel "1976" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Vibe" è locato nello stand numero "206". Il brand "Fresh Vibe" è stato fondato da "Federica Bianchi" nel "2012" e si occupa soprattutto di "alta moda".
+Il brand "Elegant Threads" è locato nello stand numero "274". Il brand "Elegant Threads" è stato fondato da "Elena Esposito" nel "2016" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Chic Craft" è locato nello stand numero "292". Il brand "Chic Craft" è stato fondato da "Andrea Esposito" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Dynamic Vibe" è locato nello stand numero "30". Il brand "Dynamic Vibe" è stato fondato da "Chiara Neri" nel "2000" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Vibe" è locato nello stand numero "36". Il brand "Urban Vibe" è stato fondato da "Paola Gallo" nel "2002" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Dynamic Look" è locato nello stand numero "213". Il brand "Dynamic Look" è stato fondato da "Giovanna Russo" nel "2020" e si occupa soprattutto di "calzature".
+Il brand "Bright Style" è locato nello stand numero "269". Il brand "Bright Style" è stato fondato da "Chiara Bianchi" nel "1988" e si occupa soprattutto di "intimo".
+Il brand "Fresh Lane" è locato nello stand numero "45". Il brand "Fresh Lane" è stato fondato da "Federica Rossi" nel "1991" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Bright Lane" è locato nello stand numero "182". Il brand "Bright Lane" è stato fondato da "Paola Neri" nel "1972" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Golden Look" è locato nello stand numero "101". Il brand "Golden Look" è stato fondato da "Francesco Gallo" nel "2008" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Threads" è locato nello stand numero "13". Il brand "Urban Threads" è stato fondato da "Luca Germano" nel "1970" e si occupa soprattutto di "alta moda".
+Il brand "Urban Look" è locato nello stand numero "281". Il brand "Urban Look" è stato fondato da "Marco Gallo" nel "2006" e si occupa soprattutto di "accessori".
+Il brand "Fresh Look" è locato nello stand numero "204". Il brand "Fresh Look" è stato fondato da "Sofia Bianchi" nel "1973" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Vibe" è locato nello stand numero "124". Il brand "Royal Vibe" è stato fondato da "Luca Fontana" nel "1978" e si occupa soprattutto di "outdoor".
+Il brand "Fresh Aura" è locato nello stand numero "182". Il brand "Fresh Aura" è stato fondato da "Chiara Esposito" nel "1993" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Vivid Wave" è locato nello stand numero "179". Il brand "Vivid Wave" è stato fondato da "Luca Russo" nel "2005" e si occupa soprattutto di "alta moda".
+Il brand "Elegant Craft" è locato nello stand numero "76". Il brand "Elegant Craft" è stato fondato da "Andrea Gallo" nel "1991" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Craft" è locato nello stand numero "290". Il brand "Fresh Craft" è stato fondato da "Giovanna Fontana" nel "2002" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Dynamic Craft" è locato nello stand numero "18". Il brand "Dynamic Craft" è stato fondato da "Luca Gallo" nel "2015" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Aura" è locato nello stand numero "229". Il brand "Golden Aura" è stato fondato da "Sofia Fontana" nel "1973" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Lane" è locato nello stand numero "295". Il brand "Golden Lane" è stato fondato da "Paola Bianchi" nel "1980" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Essence" è locato nello stand numero "7". Il brand "Chic Essence" è stato fondato da "Giovanna Rossi" nel "2006" e si occupa soprattutto di "calzature".
+Il brand "Golden Style" è locato nello stand numero "200". Il brand "Golden Style" è stato fondato da "Chiara Bianchi" nel "2004" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Stellar Wave" è locato nello stand numero "286". Il brand "Stellar Wave" è stato fondato da "Andrea Mancini" nel "2015" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Urban Craft" è locato nello stand numero "129". Il brand "Urban Craft" è stato fondato da "Andrea Bianchi" nel "1999" e si occupa soprattutto di "denim".
+Il brand "Chic Edge" è locato nello stand numero "69". Il brand "Chic Edge" è stato fondato da "Marco Neri" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Elegant Craft" è locato nello stand numero "26". Il brand "Elegant Craft" è stato fondato da "Federica Gallo" nel "2018" e si occupa soprattutto di "intimo".
+Il brand "Bright Threads" è locato nello stand numero "207". Il brand "Bright Threads" è stato fondato da "Luca Gallo" nel "1971" e si occupa soprattutto di "accessori".
+Il brand "Fresh Style" è locato nello stand numero "48". Il brand "Fresh Style" è stato fondato da "Paola Gallo" nel "1979" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Vibe" è locato nello stand numero "56". Il brand "Golden Vibe" è stato fondato da "Andrea Mancini" nel "1970" e si occupa soprattutto di "sport".
+Il brand "Golden Lane" è locato nello stand numero "254". Il brand "Golden Lane" è stato fondato da "Federica Fontana" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Chic Look" è locato nello stand numero "293". Il brand "Chic Look" è stato fondato da "Giovanna Fontana" nel "1999" e si occupa soprattutto di "lusso".
+Il brand "Royal Essence" è locato nello stand numero "259". Il brand "Royal Essence" è stato fondato da "Marco Fontana" nel "1989" e si occupa soprattutto di "gioielli".
+Il brand "Fresh Vibe" è locato nello stand numero "12". Il brand "Fresh Vibe" è stato fondato da "Marco Germano" nel "2011" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Elegant Style" è locato nello stand numero "38". Il brand "Elegant Style" è stato fondato da "Luca Esposito" nel "2002" e si occupa soprattutto di "gioielli".
+Il brand "Stellar Vibe" è locato nello stand numero "286". Il brand "Stellar Vibe" è stato fondato da "Sofia Esposito" nel "2008" e si occupa soprattutto di "calzature".
+Il brand "Urban Wave" è locato nello stand numero "240". Il brand "Urban Wave" è stato fondato da "Andrea Gallo" nel "1974" e si occupa soprattutto di "outdoor".
+Il brand "Bright Threads" è locato nello stand numero "221". Il brand "Bright Threads" è stato fondato da "Marco Russo" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Dynamic Style" è locato nello stand numero "194". Il brand "Dynamic Style" è stato fondato da "Andrea Gallo" nel "2001" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Dynamic Style" è locato nello stand numero "43". Il brand "Dynamic Style" è stato fondato da "Francesco Gallo" nel "1991" e si occupa soprattutto di "outdoor".
+Il brand "Vivid Style" è locato nello stand numero "144". Il brand "Vivid Style" è stato fondato da "Francesco Germano" nel "1974" e si occupa soprattutto di "lusso".
+Il brand "Stellar Vibe" è locato nello stand numero "262". Il brand "Stellar Vibe" è stato fondato da "Federica Bianchi" nel "1995" e si occupa soprattutto di "sport".
+Il brand "Stellar Aura" è locato nello stand numero "259". Il brand "Stellar Aura" è stato fondato da "Federica Neri" nel "1995" e si occupa soprattutto di "intimo".
+Il brand "Fresh Look" è locato nello stand numero "127". Il brand "Fresh Look" è stato fondato da "Chiara Rossi" nel "1973" e si occupa soprattutto di "sport".
+Il brand "Bright Threads" è locato nello stand numero "99". Il brand "Bright Threads" è stato fondato da "Federica Mancini" nel "2012" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Bright Craft" è locato nello stand numero "91". Il brand "Bright Craft" è stato fondato da "Elena Fontana" nel "1976" e si occupa soprattutto di "outdoor".
+Il brand "Urban Vibe" è locato nello stand numero "253". Il brand "Urban Vibe" è stato fondato da "Luca Mancini" nel "2004" e si occupa soprattutto di "outdoor".
+Il brand "Chic Lane" è locato nello stand numero "173". Il brand "Chic Lane" è stato fondato da "Sofia Fontana" nel "2010" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Chic Look" è locato nello stand numero "129". Il brand "Chic Look" è stato fondato da "Chiara Gallo" nel "1980" e si occupa soprattutto di "calzature".
+Il brand "Fresh Style" è locato nello stand numero "152". Il brand "Fresh Style" è stato fondato da "Andrea Russo" nel "2013" e si occupa soprattutto di "intimo".
+Il brand "Dynamic Threads" è locato nello stand numero "172". Il brand "Dynamic Threads" è stato fondato da "Sofia Bianchi" nel "1988" e si occupa soprattutto di "accessori".
+Il brand "Bright Lane" è locato nello stand numero "253". Il brand "Bright Lane" è stato fondato da "Luca Esposito" nel "1992" e si occupa soprattutto di "lusso".
+Il brand "Urban Essence" è locato nello stand numero "242". Il brand "Urban Essence" è stato fondato da "Federica Bianchi" nel "2011" e si occupa soprattutto di "outdoor".
+Il brand "Chic Style" è locato nello stand numero "120". Il brand "Chic Style" è stato fondato da "Marco Neri" nel "2013" e si occupa soprattutto di "outdoor".
+Il brand "Fresh Threads" è locato nello stand numero "57". Il brand "Fresh Threads" è stato fondato da "Marco Germano" nel "1977" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Edge" è locato nello stand numero "18". Il brand "Dynamic Edge" è stato fondato da "Giovanna Bianchi" nel "1976" e si occupa soprattutto di "outdoor".
+Il brand "Golden Style" è locato nello stand numero "267". Il brand "Golden Style" è stato fondato da "Chiara Fontana" nel "1990" e si occupa soprattutto di "lusso".
+Il brand "Golden Essence" è locato nello stand numero "51". Il brand "Golden Essence" è stato fondato da "Giovanna Esposito" nel "2014" e si occupa soprattutto di "costumi".
+Il brand "Golden Look" è locato nello stand numero "225". Il brand "Golden Look" è stato fondato da "Paola Bianchi" nel "1971" e si occupa soprattutto di "gioielli".
+Il brand "Stellar Essence" è locato nello stand numero "185". Il brand "Stellar Essence" è stato fondato da "Giovanna Mancini" nel "1994" e si occupa soprattutto di "sport".
+Il brand "Stellar Vibe" è locato nello stand numero "64". Il brand "Stellar Vibe" è stato fondato da "Federica Rossi" nel "1993" e si occupa soprattutto di "intimo".
+Il brand "Elegant Craft" è locato nello stand numero "195". Il brand "Elegant Craft" è stato fondato da "Giovanna Gallo" nel "2001" e si occupa soprattutto di "intimo".
+Il brand "Fresh Wave" è locato nello stand numero "72". Il brand "Fresh Wave" è stato fondato da "Marco Neri" nel "2006" e si occupa soprattutto di "alta moda".
+Il brand "Bright Edge" è locato nello stand numero "284". Il brand "Bright Edge" è stato fondato da "Federica Russo" nel "1989" e si occupa soprattutto di "alta moda".
+Il brand "Royal Style" è locato nello stand numero "104". Il brand "Royal Style" è stato fondato da "Giovanna Germano" nel "1981" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Aura" è locato nello stand numero "287". Il brand "Urban Aura" è stato fondato da "Marco Gallo" nel "2002" e si occupa soprattutto di "costumi".
+Il brand "Vivid Aura" è locato nello stand numero "155". Il brand "Vivid Aura" è stato fondato da "Sofia Russo" nel "1989" e si occupa soprattutto di "lusso".
+Il brand "Elegant Vibe" è locato nello stand numero "290". Il brand "Elegant Vibe" è stato fondato da "Sofia Gallo" nel "1993" e si occupa soprattutto di "lusso".
+Il brand "Bright Edge" è locato nello stand numero "279". Il brand "Bright Edge" è stato fondato da "Chiara Bianchi" nel "1991" e si occupa soprattutto di "intimo".
+Il brand "Golden Style" è locato nello stand numero "48". Il brand "Golden Style" è stato fondato da "Paola Fontana" nel "2004" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Lane" è locato nello stand numero "20". Il brand "Fresh Lane" è stato fondato da "Giovanna Russo" nel "2020" e si occupa soprattutto di "costumi".
+Il brand "Golden Wave" è locato nello stand numero "279". Il brand "Golden Wave" è stato fondato da "Elena Gallo" nel "1998" e si occupa soprattutto di "sport".
+Il brand "Bright Look" è locato nello stand numero "258". Il brand "Bright Look" è stato fondato da "Federica Russo" nel "2005" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Aura" è locato nello stand numero "22". Il brand "Elegant Aura" è stato fondato da "Chiara Esposito" nel "2007" e si occupa soprattutto di "accessori".
+Il brand "Chic Threads" è locato nello stand numero "101". Il brand "Chic Threads" è stato fondato da "Paola Germano" nel "1976" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Essence" è locato nello stand numero "189". Il brand "Fresh Essence" è stato fondato da "Andrea Germano" nel "1976" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Vivid Aura" è locato nello stand numero "164". Il brand "Vivid Aura" è stato fondato da "Sofia Rossi" nel "1990" e si occupa soprattutto di "calzature".
+Il brand "Chic Edge" è locato nello stand numero "27". Il brand "Chic Edge" è stato fondato da "Elena Fontana" nel "1997" e si occupa soprattutto di "sport".
+Il brand "Royal Essence" è locato nello stand numero "284". Il brand "Royal Essence" è stato fondato da "Giovanna Gallo" nel "2005" e si occupa soprattutto di "accessori".
+Il brand "Dynamic Threads" è locato nello stand numero "107". Il brand "Dynamic Threads" è stato fondato da "Elena Neri" nel "1990" e si occupa soprattutto di "sport".
+Il brand "Royal Vibe" è locato nello stand numero "207". Il brand "Royal Vibe" è stato fondato da "Chiara Fontana" nel "2019" e si occupa soprattutto di "sport".
+Il brand "Bright Style" è locato nello stand numero "300". Il brand "Bright Style" è stato fondato da "Francesco Esposito" nel "1998" e si occupa soprattutto di "alta moda".
+Il brand "Chic Lane" è locato nello stand numero "284". Il brand "Chic Lane" è stato fondato da "Federica Neri" nel "1984" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Wave" è locato nello stand numero "72". Il brand "Vivid Wave" è stato fondato da "Paola Esposito" nel "1991" e si occupa soprattutto di "calzature".
+Il brand "Golden Aura" è locato nello stand numero "79". Il brand "Golden Aura" è stato fondato da "Marco Neri" nel "2014" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Craft" è locato nello stand numero "98". Il brand "Dynamic Craft" è stato fondato da "Sofia Gallo" nel "2011" e si occupa soprattutto di "outdoor".
+Il brand "Chic Essence" è locato nello stand numero "101". Il brand "Chic Essence" è stato fondato da "Andrea Gallo" nel "2011" e si occupa soprattutto di "lusso".
+Il brand "Bright Essence" è locato nello stand numero "240". Il brand "Bright Essence" è stato fondato da "Luca Germano" nel "1998" e si occupa soprattutto di "calzature".
+Il brand "Urban Look" è locato nello stand numero "114". Il brand "Urban Look" è stato fondato da "Chiara Mancini" nel "1984" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Golden Threads" è locato nello stand numero "213". Il brand "Golden Threads" è stato fondato da "Francesco Mancini" nel "2006" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Threads" è locato nello stand numero "230". Il brand "Vivid Threads" è stato fondato da "Elena Neri" nel "1977" e si occupa soprattutto di "outdoor".
+Il brand "Golden Essence" è locato nello stand numero "126". Il brand "Golden Essence" è stato fondato da "Sofia Esposito" nel "2002" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Stellar Vibe" è locato nello stand numero "263". Il brand "Stellar Vibe" è stato fondato da "Paola Rossi" nel "1999" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Fresh Lane" è locato nello stand numero "146". Il brand "Fresh Lane" è stato fondato da "Federica Bianchi" nel "2009" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Fresh Threads" è locato nello stand numero "122". Il brand "Fresh Threads" è stato fondato da "Luca Fontana" nel "1994" e si occupa soprattutto di "lusso".
+Il brand "Chic Threads" è locato nello stand numero "222". Il brand "Chic Threads" è stato fondato da "Giovanna Neri" nel "1979" e si occupa soprattutto di "accessori".
+Il brand "Urban Craft" è locato nello stand numero "7". Il brand "Urban Craft" è stato fondato da "Elena Rossi" nel "2019" e si occupa soprattutto di "calzature".
+Il brand "Chic Essence" è locato nello stand numero "85". Il brand "Chic Essence" è stato fondato da "Francesco Mancini" nel "2016" e si occupa soprattutto di "intimo".
+Il brand "Royal Essence" è locato nello stand numero "130". Il brand "Royal Essence" è stato fondato da "Sofia Fontana" nel "1995" e si occupa soprattutto di "denim".
+Il brand "Bright Wave" è locato nello stand numero "76". Il brand "Bright Wave" è stato fondato da "Andrea Russo" nel "1999" e si occupa soprattutto di "lusso".
+Il brand "Urban Wave" è locato nello stand numero "126". Il brand "Urban Wave" è stato fondato da "Paola Gallo" nel "1983" e si occupa soprattutto di "outdoor".
+Il brand "Dynamic Threads" è locato nello stand numero "32". Il brand "Dynamic Threads" è stato fondato da "Paola Fontana" nel "1970" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Fresh Wave" è locato nello stand numero "129". Il brand "Fresh Wave" è stato fondato da "Andrea Rossi" nel "1988" e si occupa soprattutto di "abbigliamento ragazze".
+Il brand "Royal Look" è locato nello stand numero "257". Il brand "Royal Look" è stato fondato da "Luca Russo" nel "2003" e si occupa soprattutto di "intimo".
+Il brand "Chic Wave" è locato nello stand numero "62". Il brand "Chic Wave" è stato fondato da "Andrea Russo" nel "1987" e si occupa soprattutto di "calzature".
+Il brand "Elegant Vibe" è locato nello stand numero "34". Il brand "Elegant Vibe" è stato fondato da "Chiara Fontana" nel "2002" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Golden Essence" è locato nello stand numero "232". Il brand "Golden Essence" è stato fondato da "Luca Rossi" nel "1971" e si occupa soprattutto di "calzature".
+Il brand "Fresh Vibe" è locato nello stand numero "25". Il brand "Fresh Vibe" è stato fondato da "Paola Gallo" nel "2019" e si occupa soprattutto di "sport".
+Il brand "Vivid Wave" è locato nello stand numero "52". Il brand "Vivid Wave" è stato fondato da "Chiara Mancini" nel "1984" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Fresh Style" è locato nello stand numero "195". Il brand "Fresh Style" è stato fondato da "Luca Mancini" nel "1983" e si occupa soprattutto di "denim".
+Il brand "Stellar Threads" è locato nello stand numero "276". Il brand "Stellar Threads" è stato fondato da "Elena Mancini" nel "1996" e si occupa soprattutto di "sport".
+Il brand "Dynamic Vibe" è locato nello stand numero "271". Il brand "Dynamic Vibe" è stato fondato da "Chiara Neri" nel "2011" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Stellar Threads" è locato nello stand numero "299". Il brand "Stellar Threads" è stato fondato da "Elena Rossi" nel "2018" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Vivid Vibe" è locato nello stand numero "177". Il brand "Vivid Vibe" è stato fondato da "Luca Mancini" nel "1981" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Style" è locato nello stand numero "182". Il brand "Urban Style" è stato fondato da "Giovanna Rossi" nel "1986" e si occupa soprattutto di "lusso".
+Il brand "Urban Threads" è locato nello stand numero "135". Il brand "Urban Threads" è stato fondato da "Luca Russo" nel "1996" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Edge" è locato nello stand numero "164". Il brand "Royal Edge" è stato fondato da "Francesco Rossi" nel "1980" e si occupa soprattutto di "accessori".
+Il brand "Royal Wave" è locato nello stand numero "141". Il brand "Royal Wave" è stato fondato da "Luca Rossi" nel "1983" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Royal Look" è locato nello stand numero "83". Il brand "Royal Look" è stato fondato da "Andrea Mancini" nel "1976" e si occupa soprattutto di "outdoor".
+Il brand "Stellar Craft" è locato nello stand numero "66". Il brand "Stellar Craft" è stato fondato da "Chiara Germano" nel "1993" e si occupa soprattutto di "intimo".
+Il brand "Royal Essence" è locato nello stand numero "22". Il brand "Royal Essence" è stato fondato da "Chiara Rossi" nel "1972" e si occupa soprattutto di "lusso".
+Il brand "Stellar Craft" è locato nello stand numero "21". Il brand "Stellar Craft" è stato fondato da "Marco Germano" nel "1981" e si occupa soprattutto di "lusso".
+Il brand "Bright Lane" è locato nello stand numero "98". Il brand "Bright Lane" è stato fondato da "Marco Russo" nel "1976" e si occupa soprattutto di "costumi".
+Il brand "Chic Edge" è locato nello stand numero "257". Il brand "Chic Edge" è stato fondato da "Marco Esposito" nel "1977" e si occupa soprattutto di "costumi".
+Il brand "Chic Aura" è locato nello stand numero "174". Il brand "Chic Aura" è stato fondato da "Sofia Mancini" nel "1996" e si occupa soprattutto di "calzature".
+Il brand "Chic Lane" è locato nello stand numero "63". Il brand "Chic Lane" è stato fondato da "Federica Bianchi" nel "2009" e si occupa soprattutto di "lusso".
+Il brand "Bright Lane" è locato nello stand numero "35". Il brand "Bright Lane" è stato fondato da "Francesco Rossi" nel "1983" e si occupa soprattutto di "lusso".
+Il brand "Bright Essence" è locato nello stand numero "204". Il brand "Bright Essence" è stato fondato da "Chiara Neri" nel "2005" e si occupa soprattutto di "lusso".
+Il brand "Urban Lane" è locato nello stand numero "145". Il brand "Urban Lane" è stato fondato da "Giovanna Esposito" nel "2020" e si occupa soprattutto di "calzature".
+Il brand "Elegant Aura" è locato nello stand numero "284". Il brand "Elegant Aura" è stato fondato da "Francesco Russo" nel "1978" e si occupa soprattutto di "alta moda".
+Il brand "Dynamic Lane" è locato nello stand numero "293". Il brand "Dynamic Lane" è stato fondato da "Luca Esposito" nel "2018" e si occupa soprattutto di "costumi".
+Il brand "Golden Wave" è locato nello stand numero "30". Il brand "Golden Wave" è stato fondato da "Sofia Neri" nel "2010" e si occupa soprattutto di "accessori".
+Il brand "Vivid Wave" è locato nello stand numero "278". Il brand "Vivid Wave" è stato fondato da "Sofia Bianchi" nel "1985" e si occupa soprattutto di "lusso".
+Il brand "Elegant Style" è locato nello stand numero "38". Il brand "Elegant Style" è stato fondato da "Chiara Rossi" nel "1974" e si occupa soprattutto di "intimo".
+Il brand "Bright Essence" è locato nello stand numero "141". Il brand "Bright Essence" è stato fondato da "Chiara Neri" nel "1973" e si occupa soprattutto di "calzature".
+Il brand "Elegant Look" è locato nello stand numero "229". Il brand "Elegant Look" è stato fondato da "Chiara Mancini" nel "2003" e si occupa soprattutto di "denim".
+Il brand "Royal Essence" è locato nello stand numero "209". Il brand "Royal Essence" è stato fondato da "Elena Gallo" nel "2011" e si occupa soprattutto di "intimo".
+Il brand "Fresh Wave" è locato nello stand numero "87". Il brand "Fresh Wave" è stato fondato da "Giovanna Rossi" nel "2010" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Royal Wave" è locato nello stand numero "163". Il brand "Royal Wave" è stato fondato da "Andrea Gallo" nel "2015" e si occupa soprattutto di "accessori".
+Il brand "Elegant Lane" è locato nello stand numero "146". Il brand "Elegant Lane" è stato fondato da "Francesco Fontana" nel "2016" e si occupa soprattutto di "accessori".
+Il brand "Elegant Style" è locato nello stand numero "85". Il brand "Elegant Style" è stato fondato da "Sofia Bianchi" nel "1984" e si occupa soprattutto di "lusso".
+Il brand "Royal Edge" è locato nello stand numero "161". Il brand "Royal Edge" è stato fondato da "Elena Germano" nel "1993" e si occupa soprattutto di "denim".
+Il brand "Vivid Look" è locato nello stand numero "140". Il brand "Vivid Look" è stato fondato da "Federica Gallo" nel "2008" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Chic Essence" è locato nello stand numero "186". Il brand "Chic Essence" è stato fondato da "Giovanna Bianchi" nel "1975" e si occupa soprattutto di "abbigliamento donna".
+Il brand "Stellar Style" è locato nello stand numero "232". Il brand "Stellar Style" è stato fondato da "Sofia Fontana" nel "1971" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Urban Essence" è locato nello stand numero "60". Il brand "Urban Essence" è stato fondato da "Giovanna Esposito" nel "1977" e si occupa soprattutto di "alta moda".
+Il brand "Vivid Craft" è locato nello stand numero "145". Il brand "Vivid Craft" è stato fondato da "Francesco Fontana" nel "2000" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Vivid Aura" è locato nello stand numero "158". Il brand "Vivid Aura" è stato fondato da "Giovanna Bianchi" nel "1985" e si occupa soprattutto di "calzature".
+Il brand "Urban Look" è locato nello stand numero "261". Il brand "Urban Look" è stato fondato da "Elena Germano" nel "1983" e si occupa soprattutto di "alta moda".
+Il brand "Elegant Essence" è locato nello stand numero "156". Il brand "Elegant Essence" è stato fondato da "Sofia Russo" nel "1994" e si occupa soprattutto di "outdoor".
+Il brand "Elegant Craft" è locato nello stand numero "257". Il brand "Elegant Craft" è stato fondato da "Sofia Germano" nel "2014" e si occupa soprattutto di "intimo".
+Il brand "Golden Style" è locato nello stand numero "291". Il brand "Golden Style" è stato fondato da "Paola Neri" nel "2000" e si occupa soprattutto di "accessori".
+Il brand "Chic Look" è locato nello stand numero "105". Il brand "Chic Look" è stato fondato da "Marco Esposito" nel "1971" e si occupa soprattutto di "gioielli".
+Il brand "Urban Threads" è locato nello stand numero "38". Il brand "Urban Threads" è stato fondato da "Paola Rossi" nel "1987" e si occupa soprattutto di "costumi".
+Il brand "Chic Style" è locato nello stand numero "230". Il brand "Chic Style" è stato fondato da "Elena Gallo" nel "1987" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Look" è locato nello stand numero "220". Il brand "Elegant Look" è stato fondato da "Chiara Esposito" nel "1976" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Royal Craft" è locato nello stand numero "222". Il brand "Royal Craft" è stato fondato da "Giovanna Gallo" nel "2011" e si occupa soprattutto di "costumi".
+Il brand "Elegant Look" è locato nello stand numero "183". Il brand "Elegant Look" è stato fondato da "Elena Bianchi" nel "2006" e si occupa soprattutto di "gioielli".
+Il brand "Dynamic Essence" è locato nello stand numero "31". Il brand "Dynamic Essence" è stato fondato da "Sofia Mancini" nel "1987" e si occupa soprattutto di "costumi".
+Il brand "Dynamic Style" è locato nello stand numero "263". Il brand "Dynamic Style" è stato fondato da "Paola Bianchi" nel "1981" e si occupa soprattutto di "abbigliamento bambini".
+Il brand "Elegant Style" è locato nello stand numero "268". Il brand "Elegant Style" è stato fondato da "Marco Fontana" nel "2009" e si occupa soprattutto di "sport".
+Il brand "Elegant Look" è locato nello stand numero "103". Il brand "Elegant Look" è stato fondato da "Andrea Esposito" nel "1998" e si occupa soprattutto di "calzature".
+Il brand "Golden Essence" è locato nello stand numero "67". Il brand "Golden Essence" è stato fondato da "Giovanna Germano" nel "1998" e si occupa soprattutto di "gioielli".
+Il brand "Stellar Edge" è locato nello stand numero "47". Il brand "Stellar Edge" è stato fondato da "Sofia Mancini" nel "2006" e si occupa soprattutto di "intimo".
+Il brand "Royal Edge" è locato nello stand numero "242". Il brand "Royal Edge" è stato fondato da "Marco Bianchi" nel "1989" e si occupa soprattutto di "lusso".
+Il brand "Royal Vibe" è locato nello stand numero "217". Il brand "Royal Vibe" è stato fondato da "Sofia Gallo" nel "1982" e si occupa soprattutto di "sport".
+Il brand "Fresh Aura" è locato nello stand numero "232". Il brand "Fresh Aura" è stato fondato da "Elena Mancini" nel "1987" e si occupa soprattutto di "accessori".
+Il brand "Urban Vibe" è locato nello stand numero "32". Il brand "Urban Vibe" è stato fondato da "Sofia Rossi" nel "2005" e si occupa soprattutto di "alta moda".
+Il brand "Fresh Lane" è locato nello stand numero "186". Il brand "Fresh Lane" è stato fondato da "Luca Fontana" nel "2015" e si occupa soprattutto di "gioielli".
+Il brand "Royal Threads" è locato nello stand numero "193". Il brand "Royal Threads" è stato fondato da "Francesco Mancini" nel "1979" e si occupa soprattutto di "calzature".
+Il brand "Vivid Edge" è locato nello stand numero "25". Il brand "Vivid Edge" è stato fondato da "Paola Esposito" nel "1987" e si occupa soprattutto di "abbigliamento uomo".
+Il brand "Dragon" è locato nello stand numero "7". Il brand "Dragon" è stato fondato da "Akira" nel "1984" e si occupa soprattutto di "anime".
+

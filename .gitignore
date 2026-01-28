@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Private / local config
+chatgpt_settings.json
+
+# Local models (do NOT push huge GGUF files)
+models/
+
+# RAG stores / indexes (often rebuildable)
+rag_store/
+chromadb/
+faiss/
+*.faiss
+*.pkl
+
+# Temp
+temp/
+tmp/
